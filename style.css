@@ -1,0 +1,348 @@
+/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #222;
+    color: #fff;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: rgba(34, 34, 34, 0.95);
+    backdrop-filter: blur(8px);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: gold;
+}
+
+.logo span {
+    color: white;
+}
+
+.nav a {
+    margin-left: 25px;
+    color: gold;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: white;
+    text-shadow: 0 0 10px gold;
+    transform: translateY(-3px);
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    /* background: url('../ressources/images/hero-bg2.jpg') center/cover no-repeat; */
+    background: url('fitness.webp') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(34, 34, 34, 0.5);
+    z-index: 1;
+    border-bottom: 5px solid gold;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    color: gold;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+    animation: fadeIn 2s;
+}
+
+.hero-content p {
+    font-size: 22px;
+    max-width: 600px;
+}
+
+.btn {
+    padding: 14px 40px;
+    background: linear-gradient(45deg, gold, #ffdd55);
+    color: #000;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px gold;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* PRODUITS */
+.products-section {
+    padding: 120px 50px;
+}
+
+.products-section h2 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 50px;
+    color: gold;
+    text-shadow: 0 0 10px gold;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    background: #333;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid rgba(255, 215, 0, 0.2);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.5);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.product-card img:hover {
+    transform: scale(1.05);
+}
+
+.product-card h3 {
+    color: gold;
+}
+
+.product-card span {
+    font-weight: bold;
+    color: white;
+}
+
+.product-card p {
+    color: #ddd;
+}
+
+/* COACHING */
+.coaching-section {
+    padding: 120px 50px;
+    background: #1f1f1f;
+}
+
+.coaching-section h2 {
+    text-align: center;
+    font-size: 40px;
+    color: gold;
+    margin-bottom: 50px;
+}
+
+.coaching-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.coach-card {
+    background: #2a2a2a;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.coach-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.coach-card img:hover {
+    transform: scale(1.05);
+}
+
+.coach-card h3 {
+    color: gold;
+    margin-bottom: 10px;
+}
+
+.coach-card p {
+    color: #ddd;
+    margin-bottom: 15px;
+}
+
+.btn-small {
+    padding: 10px 25px;
+    background: gold;
+    color: #000;
+    font-weight: bold;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-small:hover {
+    background: #ffdd55;
+    transform: scale(1.05);
+}
+
+/* AVIS */
+.avis-section {
+    padding: 120px 50px;
+    background: #2b2b2b;
+}
+
+.avis-section h2 {
+    text-align: center;
+    color: gold;
+    margin-bottom: 50px;
+    font-size: 38px;
+}
+
+.avis-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.avis-card {
+    background: #333;
+    padding: 20px;
+    width: 280px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.avis-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px gold;
+}
+
+.stars {
+    color: gold;
+    font-size: 20px;
+}
+
+.result-img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* CONTACT */
+.contact-section {
+    padding: 120px 50px;
+}
+
+.contact-section h2 {
+    color: gold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea {
+    padding: 12px;
+    background: #333;
+    border: 1px solid gold;
+    border-radius: 10px;
+    color: white;
+}
+
+button {
+    cursor: pointer;
+    background: gold;
+    color: #000;
+    padding: 12px;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ffdd55;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #2a2a2a;
+    color: gold;
+    border-top: 1px solid rgba(255, 215, 0, 0.3);
+}
